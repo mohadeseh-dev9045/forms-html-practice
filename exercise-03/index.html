@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>فرم ثبت نام دوره آموزشی برنامه نویسی </h1>
+        <p>جهت دریافت مشاوره و یا ثبت نام فرم زیر را تکمیل کنید </p>
+    </header>
+    <main>
+        <section>
+            <form action="">
+                <fieldset>
+                <legend>اطلاعات فردی</legend>
+                <label for="name">نام</label>
+                    <input type="text"
+                    id="name"
+                    name="name"
+                    required
+                    autocomplete="given-name"
+                    placeholder="نام را وارد کنید">
+                    <br>
+                    <label for="lastName">نام خانوادگی</label>
+                    <input type="text"
+                    id="lastName"
+                    name="lastName"
+                    required
+                    autocomplete="family-name"
+                    placeholder="نام خانوادگی را وارد کنید">
+                    <br>
+                    <label for="email">ایمیل</label>
+                    <input type="email"
+                    id="email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                    placeholder="ایمیل را وارد کنید">
+                    <br>
+                    <label for="pass">رمز عبور </label>
+                    <input type="password"
+                    id="pass"
+                    name="password"
+                    required
+                    autocomplete="new-password"
+                    placeholder="رمز عبور را وارد کنید">
+                    <br>
+                    <label for="reapetpass">تکرار رمز عبور</label>
+                    <input type="password"
+                    id="reapetpass"
+                    name="reapetpassword"
+                    required
+                    autocomplete="current-password"
+                    placeholder="تکرار رمز عبور وارد شده">
+                    <br>
+                    <label for="phone">تلفن همراه</label>
+                    <input type="tel"
+                    id="phone"
+                    name="phonenumber"
+                    required
+                    autocomplete="tel"
+                    placeholder="09923434567">
+                    <br>
+                    <label for="birth">تاریخ تولد</label>
+                    <input type="date"
+                    id="birth"
+                    name="birthday"
+                    required
+                    autocomplete="bday"
+                    placeholder="2026/04/09">
+                    <br>
+                    <label for="profile">عکس پروفایل</label>
+                    <input type="file"
+                    accept="image/*"
+                    id="profile"
+                    name="profileimage"
+                    required
+                    >
+            </fieldset>
+            <fieldset>
+                <legend>اطلاعات آموزشی</legend>
+                <label for="female"> زن
+                    <input type="radio"
+                    id="female"
+                    name="gender"
+                    value="female"
+                    >
+                </label>
+                <label for="male">مرد
+                    <input type="radio"
+                    id="male"
+                    name="gender"
+                    value="male"
+                    required
+                    >
+                </label>
+                <label for="Genderless">ترجیح میدهم نگویم
+                    <input type="radio"
+                     id="Genderless"
+                     name="gender"
+                     value="Genderless">
+                </label>
+                <br>
+                <p>سطح برنامه نویسی :</p>
+                <label for="advanced">پیشرفته
+                    <input type="radio"
+                    id="advanced"
+                    name="levelprogramming"
+                    value="advanced">
+                </label>
+                <label for="intermediate">متوسط
+                    <input type="radio"
+                    id="intermediate"
+                    name="levelprogramming"
+                    value="intermediate">
+                </label>
+                <label for="Beginner">مبتدی
+                    <input type="radio"
+                    id="Beginner"
+                    name="levelprogramming"
+                    value="Beginner"
+                    required>
+                </label>
+                <br>
+
+                <p>زبان های مورد علاقه :</p>
+                <label for="python">Python</label>
+                <input type="checkbox"
+                id="python"
+                name="programming"
+                value="python">
+
+                <label for="css">Css</label>
+                <input type="checkbox"
+                id="css"
+                name="programming"
+                value="css">
+
+                <label for="sql">SQL</label>
+                <input type="checkbox"
+                id="sql"
+                name="programming"
+                value="sql">
+
+                <label for="html">HTML</label>
+                <input type="checkbox"
+                id="html"
+                name="programming"
+                value="html">
+
+                <label for="js">JS</label>
+                <input type="checkbox"
+                id="js"
+                name="programming"
+                value="js">
+
+                <label for="php">PHP</label>
+                <input type="checkbox"
+                id="php"
+                name="programming"
+                value="php">
+                     
+            </fieldset>
+
+            <fieldset>
+                <legend>انتخاب دوره ها</legend>
+                <select name="courses" id="courses" required>
+                    <option value="">یک دوره را انتخاب کنید</option>
+                    <optgroup label="FrontEnd">
+                        <option value="css">Css</option>
+                        <option value="html">Html</option>
+                        <option value="js">JavaScript</option>
+                    </optgroup>
+                    <optgroup label="AI">
+                        <option value="python">Python</option>
+                        <option value="sql">SQL</option>
+                        <option value="php">PHP</option>
+                        <option value="data">Data</option>
+                    </optgroup>
+                    <optgroup label="Programming">
+                        <option value="c#">C#</option>
+                        <option value="c++">C++</option>
+                        <option value="Java">Java</option>
+                        <option value="c">C</option>
+
+                    </optgroup>
+                </select>
+            </fieldset>
+            <fieldset>
+                <legend>اطلاعات تکمیلی</legend>
+                <label for="time">ساعت مناسب کلاس</label>
+                <input type="time"
+                id="time"
+                name="time"
+                required>
+                <br>
+                <label for="date">تاریخ شروع موردنظر</label>
+                <input type="date"
+                id="date"
+                name="date"
+                required>
+                <br>
+                <label for="study">تعداد ساعات مطالعه در روز</label>
+                <input type="range"
+                id="study"
+                name="studyhours"
+                min="0"
+                max="12"
+                value="3"
+                step="1"
+                required>
+                <br>
+                <label for="color">رنگ مورد علاقه رابط کاربری</label>
+                <input type="color"
+                id="color"
+                name="color"
+               >
+                <br>
+                <label for="url">آدرس سایت یا گیت هاب</label>
+                <input type="url"
+                id="url"
+                name="url"
+                placeholder="https://github.com/username"
+                required>
+            </fieldset>
+            <fieldset>
+                <legend>درباره خودتان</legend>
+                <label for="bio">درباره خودتان</label>
+                <textarea name="bio" id="bio" placeholder="درباره خودتان بنویسید"></textarea>
+                <label for="exercise">تجربه های گذشته</label>
+                <textarea name="exercise" id="exercise" placeholder="تجربه های قبلی را ذکر کنید"></textarea>
+                <label for="plan">برنامه آیندت چیه؟</label>
+                <textarea name="plan" id="plan" placeholder="درباره برنامه آینده خود بنویسید"></textarea>
+            </fieldset>
+            <br>
+            <label for="law">قوانین و مقررات و خوانده و میپذیرم</label>
+            <input type="checkbox"
+            id="law"
+            name="law"
+            required>
+            <br>
+            <hr>
+            <br>
+            <button type="reset">پاک کردن اطلاعات</button>
+            <button type="submit">ذخیره اطلاعات</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

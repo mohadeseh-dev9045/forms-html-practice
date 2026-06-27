@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>فرم درخواست استخدام برنامه نویس </h1>
+        <p>لطفا جهت ارسال رزومه اطلاعات زیر را تکمیل کنید</p>
+    </header>
+    <main>
+        <form action="">
+            <fieldset>
+                <legend>اطلاعات هویتی</legend>
+                <label for="name">نام</label>
+                <input type="text"
+                id="name"
+                name="name"
+                required
+                autocomplete="given-name"
+                placeholder="محدثه ">
+                <br>
+                <label for="lastName">نام خانوادگی</label>
+                <input type="text"
+                id="lastName"
+                name="lastName"
+                required
+                autocomplete="family-name"
+                placeholder="نوری">
+                <br>
+                <label for="email">ایمیل</label>
+                <input type="email"
+                id="email"
+                name="email"
+                required
+                autocomplete="email"
+                placeholder="1234@gmail.com">
+                <br>
+                <label for="phone">شماره موبایل</label>
+                <input type="tel"
+                id="phone"
+                name="phonenumber"
+                required
+                autocomplete="tel"
+                placeholder="09912345675">
+                <br>
+                <label for="birth">تاریخ تولد</label>
+                <input type="date"
+                id="birth"
+                name="birthday"
+                required
+                autocomplete="bday"
+                >
+                <br>
+                <label for="profile">عکس پروفایل</label>
+                <input type="file"
+                accept="image/*"
+                id="profile"
+                name="profilephoto"
+                required>
+                <br>
+            </fieldset>
+        
+            <fieldset>
+                <legend>اطلاعات شغلی</legend>
+                <p>جنسیت :</p>
+                <label for="female">خانم
+                    <input type="radio"
+                    id="female"
+                    name="gender"
+                    value="female"
+                    >
+                </label>
+                <label for="male">آقا
+                    <input type="radio"
+                    id="male"
+                    name="gender"
+                    value="male"
+                    >
+                </label>
+                <label for="genderless">ترجیح میدهم نگویم
+                    <input type="radio"
+                    id="genderless"
+                    name="gender"
+                    value="genderless"
+                    >
+                </label>
+                <p>وضعیت تاهل :</p>
+                <label for="single">مجرد
+                    <input type="radio"
+                    id="single"
+                    value="single"
+                    name="maritalstatus">
+                </label>
+                <label for="married">متاهل
+                    <input type="radio"
+                    id="married"
+                    name="maritalstatus"
+                    value="married">
+                </label>
+                <p>شهر محل سکونت</p>
+                <select name="city" id="city">
+                    <option value="">لطفا شهر را انتخاب کنید</option>
+                    <optgroup label="جنوب">
+                        <option value="bandar">بندر عباس</option>
+                        <option value="bushehr">بوشهر</option>
+                        <option value="ahvaz">اهواز</option>
+                    </optgroup>
+                    <optgroup label="مرکز">
+                        <option value="tehran">تهران</option>
+                        <option value="arak">اراک</option>
+                        <option value="qom">قم</option>
+                    </optgroup>
+                    <optgroup label="شمال">
+                        <option value="sari">ساری</option>
+                        <option value="rasht">رشت</option>
+                        <option value="anzali">انزلی</option>
+                    </optgroup>
+                </select>
+                <p>وضعیت اشتغال</p>
+                <select name="jobstatus" id="jobstatus">
+                    <option value="">لطفا انتخاب کنید</option>
+                    <option value="student">دانشجو</option>
+                    <option value="freelanser">فریلنسری</option>
+                    <option value="employed">شاغل</option>
+                    <option value="jobseeker">جویای کار</option>
+                </select>
+                
+            </fieldset>
+            <fieldset>
+                <legend>مهارت ها </legend>
+                <p>زبان های برنامه نویسی</p>
+                <label for="Py">Python
+                    <input type="checkbox"
+                    id="Py"
+                    name="programming[]"
+                    value="python">
+                </label>
+                <label for="csharp">Csharp
+                    <input type="checkbox"
+                    id="csharp"
+                    name="programming[]"
+                    value="csharp">
+                </label>
+                <label for="cplusplus">Cplusplus
+                    <input type="checkbox"
+                    id="cplusplus"
+                    name="programming[]"
+                    value="cplusplus">
+                </label>
+                <label for="sql">SQL
+                    <input type="checkbox"
+                    id="sql"
+                    name="programming[]"
+                    value="sql">
+                </label>
+                <p>تکنولوژی های مورد علاقه </p>
+                <label for="ai">AI
+                    <input type="checkbox"
+                    id="ai"
+                    name="tecnology[]"
+                    value="ai">
+                </label>
+                <label for="frontend">Front End
+                   <input type="checkbox"
+                   id="frontend"
+                   name="tecnology[]"
+                   value="front end">
+                </label>
+                <label for="backend">Back End
+                   <input type="checkbox"
+                   id="backend"
+                   name="tecnology[]"
+                   value="back end">
+                </label>
+                <label for="mobile">Mobile
+                   <input type="checkbox"
+                   id="mobile"
+                   name="tecnology[]"
+                   value="mobile">
+                </label>
+
+            </fieldset>
+            <fieldset>
+                <legend>سابقه و نمونه کار</legend>
+                <label for="years">تعداد سال های تجربه :</label>
+                <input type="number"
+                id="years"
+                name="numberofyears"
+                min="2"
+                max="50"
+                required>
+                <br>
+                <label for="github">لینک گیت هاب :</label>
+                <input type="url"
+                id="github"
+                name="urlgithub"
+                placeholder="https://github.com/username"
+                required>
+                <br>
+                <label for="linkedin">لینک لینکدین :</label>
+                <input type="url"
+                id="linkedin"
+                name="urllinkedin"
+                placeholder="https://linkedin.com/in/username"
+                required>
+                <br>
+                <label for="resome">آپلود رزومه</label>
+                <input type="file"
+                accept=".pdf,.doc,.docx"
+                id="resome"
+                name="resome"
+                required>
+                <br>
+                <label for="nemonekar">آپلود نمونه کار</label>
+                <input type="file"
+                multiple
+                id="nemonekar"
+                name="nemonekar"
+                required>
+            </fieldset>
+            <fieldset>
+                <legend>برنامه زمانی</legend>
+                <label for="date">تاریخ شروع همکاری :</label>
+                <input type="date"
+                id="date"
+                name="date"
+                required>
+                <br>
+                <label for="time">ساعت مناسب مصاحبه :</label>
+                <input type="time"
+                id="time"
+                name="time"
+                required>
+                <br>
+                <label for="learn">میزان آمادگی برای یادگیری :</label>
+                <input type="range"
+                step="10"
+                min="0"
+                max="100"
+                value="50"
+                id="learn"
+                name="rangestudy"
+                required>
+                <br>
+                <label for="study">تعداد ساعات مطالعه در روز :</label>
+                <input type="number"
+                id="study"
+                name="studyhours"
+                required
+                min="0"
+                max="24"
+                placeholder="2">
+
+            </fieldset>
+            <fieldset>
+                <legend>سوالات تشریحی</legend>
+                <label for="bio">خودت را معرفی کن </label>
+                <textarea name="bio" id="bio" placeholder="راجب خودت بنویس ..."></textarea>
+                <br>
+                <label for="programming">چرا میخواهی برنامه نویس شوی؟</label>
+                <textarea name="programming" id="programming" placeholder="انگیزه خودت را بنویس"></textarea>
+                <br>
+                <label for="goal">بزرگ ترین هدفت در سه سال آینده ؟</label>
+                <textarea name="goal" id="goal" placeholder="بزرگ ترین هدفت رو بنویس"></textarea>
+                <br>
+                <label for="why">چرا باید شما را استخدام کنیم؟</label>
+                <textarea name="why" id="why" placeholder="چرا شما را استخدام کنیم؟"></textarea>
+            </fieldset>
+            <fieldset>
+                <legend>تایید نهایی</legend>
+                <p>آیا شرایط دورکاری را میپذیرید ؟</p>
+                <label for="distance">بله
+                    <input type="radio"
+                    id="distance"
+                    name="workingdistance"
+                    value="yes"
+                    >
+                </label>
+                <label for="nodistance">خیر
+                    <input type="radio"
+                    id="nodistance"
+                    name="workingdistance"
+                    value="no"
+                    >
+                </label>
+                <br>
+                <label for="law">قوانین و مقررات را میپذیرید؟</label>
+                <input type="checkbox"
+                id="law"
+                name="thelaw"
+                required>
+                <br>
+                <label for="learning">آیا حاضر به یادگیری مداوم هستید؟</label>
+                <input type="checkbox"
+                id="learning"
+                name="learning"
+                >
+            </fieldset>
+            <button type="submit">ذخیره اطلاعات و ارسال</button>
+        </form>
+    </main>
+</body>
+</html>

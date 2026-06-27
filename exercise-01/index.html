@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1></h1>
+    </header>
+    <main>
+        <section>
+            <form action="">
+                <fieldset>
+                
+                <legend>اطلاعات شخصی :</legend>
+
+
+                <label for="name">نام :</label>
+                <input type="text"
+                id="name"
+                name="name"
+                required
+                placeholder="لطفا نام خود را وارد کنید"
+                autocomplete="name">
+                <br>
+                <label for="lastname">نام خانوادگی :</label>
+                <input type="text"
+                id="lastname"
+                name="lastname"
+                required
+                placeholder="لطفا نام خانوادگی خود را وارد کنید"
+                autocomplete="family-name">
+<br>
+                <label for="email">ایمیل :</label>
+                <input type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="لطفا ایمیل خود را وارد کنید"
+                autocomplete="email">
+
+                <label for="pass">رمز عبور :</label>
+                <input type="password"
+                id="pass"
+                name="password"
+                required
+                placeholder="لطفا رمز عبور را وارد کنید "
+                autocomplete="current-password">
+                <small><a href="#">فراموشی رمز عبور</a></small>
+
+                <br>
+
+                <label for="number">تلفن همراه :
+                <input type="tel"
+                id="number"
+                name="phonenumber"
+                required
+                placeholder="لطفا تلفن همراه خود را وارد کنید"
+                autocomplete="tel">
+                </label>
+
+                <br>
+
+                <label for="birth">تاریخ تولد :
+                <input type="date"
+                id="birth"
+                name="date"
+                required
+                placeholder="تاریخ تولد خود را وارد کنید"
+                autocomplete="bday">
+                </label>
+
+                <br>
+
+                <small>لطفا جنسیت را انتخاب کنید</small>
+                <br>
+                <label for="female">زن</label>
+                <input type="radio"
+                name="gender"
+                id="female"
+                value="female"
+                required>
+
+                <label for="male">مرد </label>
+                <input type="radio"
+                name="gender"
+                id="male"
+                value="male">
+            </fieldset>
+
+
+            <fieldset>
+                    <legend>علاقه مندی ها :</legend>
+                 
+                        <small>علاقه مندی های خود را انتخاب کنید</small>
+                        <br>
+
+                        <label for="prog">برنامه نویسی</label>
+                        <input type="checkbox"
+                        id="prog"
+                        name="interests"
+                        value="programming">
+
+                        <label for="ai">هوش مصنوعی</label>
+                        <input type="checkbox"
+                        id="ai"
+                        name="interests"
+                        value="ai">
+
+                        <label for="data">پایگاه داده</label>
+                        <input type="checkbox"
+                        id="data"
+                        name="interests"
+                        value="data">
+
+                        <label for="back">بک اند</label>
+                        <input type="checkbox"
+                        id="back"
+                        name="interests"
+                        value="back-end">
+                        <br>
+                        <textarea name="bio" id="bio" placeholder="راجب خودتان بنویسید"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>شهر محل سکونت :</legend>
+                    <select name="city" id="city">
+                        <option value="tehran">تهران</option>
+                        <option value="shiraz">شیراز</option>
+                        <option value="qom">قم</option>
+                        <option value="esfahan">اصفهان</option>
+                    </select>
+                </fieldset>
+        
+               <button type="submit">ذخیره اطلاعات</button>
+               <button type="reset">پاک کردن اطلاعات</button>
+               </form>
+
+        </section>
+    </main>
+</body>
+</html>
